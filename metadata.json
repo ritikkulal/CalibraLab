@@ -1,0 +1,6 @@
+{
+  "name": "CalibraLab — Probability Calibration Workbench",
+  "description": "Train classification models, apply Platt scaling, isotonic regression, and temperature scaling, and evaluate probability calibration with reliability diagrams, ECE, and risk-threshold simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
